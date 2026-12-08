@@ -28,7 +28,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PATCH_BASE: b6dcfc53809855a5a9d42a48800c7f3e7bac06b1 # the upstream commit this branch is rebased on: the patches are what comes after it
+  PATCH_BASE: 0f118c2683adb44a7003d34d851f1cd75ae1c1bc # the upstream commit this branch is rebased on: the patches are what comes after it
 
 jobs:
   image:
