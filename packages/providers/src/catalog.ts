@@ -905,7 +905,7 @@ export const isCustomModel = (id: string) => CUSTOM_ID.test(id);
  * (Amazon Bedrock's runtime and Mantle, a gateway) on an Anthropic-compatible endpoint, and its ids all name it
  * (`global.anthropic.claude-sonnet-5-5`). Another company's model isn't trusted to (`ModelInfo.images`).
  */
-export const endpointReadsImages = (style: "openai" | "anthropic", model: string) =>
+export const endpointReadsImages = (style: "openai" | "openai-responses" | "anthropic", model: string) =>
   style === "anthropic" && /claude/i.test(model);
 
 /** Agents work by tool calls: a model that made one first, then an untested one, then one that only talked, then failed. */
